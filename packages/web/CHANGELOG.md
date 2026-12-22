@@ -1,5 +1,13 @@
 # @solidjs/web
 
+## 2.0.7
+
+### Patch Changes
+
+- Updated dependencies [21b3c46]
+- Updated dependencies [b58aa5c]
+  - solid-js@2.0.7
+
 ## 2.0.6
 
 ### Patch Changes

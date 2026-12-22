@@ -1,5 +1,13 @@
 # @solidjs/html
 
+## 2.0.5
+
+### Patch Changes
+
+- b442408: Static `xlink:` and `xml:` attributes on SVG and MathML elements now get their namespaces, as the HTML parser gives them. A template like `<svg><use xlink:href="#icon" /></svg>` set a plain `xlink:href` attribute, which browsers ignore, so the icon never rendered.
+- 348742e: A valueless `prop:` attribute (`<input prop:checked />`) now sets the property to `true`, as JSX does since #4180, instead of writing a literal `prop:checked` attribute and leaving the property unset.
+  - @solidjs/web@2.0.7
+
 ## 2.0.4
 
 ### Patch Changes
